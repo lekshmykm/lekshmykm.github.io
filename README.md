@@ -20,11 +20,9 @@ so teams get fast, reliable feedback on every release.
 
 ## Featured projects
 
-| Project | What it shows |
-|---|---|
 | [playwright-typescript-framework](https://github.com/lekshmykm/playwrightests_autoscale) | Page objects, fixtures, reports|
 | [api-testing-suite](https://github.com/lekshmykm/gist_api_ui) | REST API automation  |
-- ** Other projects worked on are available on https://github.com/lekshmykm
+-  Other projects worked on are available on  [github.com/yourusername](https://github.com/lekshmykm)
 
 ## How I work
 
@@ -52,5 +50,5 @@ English (fluent) · German (B1, currently preparing)
 ## Let's connect
 
 - LinkedIn: [My LinkedIn profile](https://www.linkedin.com/in/lekshmy-kannan-maya-081742186/)
-- GitHub: [github.com/yourusername](https://github.com/yourusername)
+- GitHub: [github.com/yourusername](https://github.com/lekshmykm)
 - Email: [lekshmy.kannan.maya@gmail.com](mailto:lekshmy.kannan.maya@gmail.com)
