@@ -22,7 +22,6 @@ so teams get fast, reliable feedback on every release.
 
 | [playwright-typescript-framework](https://github.com/lekshmykm/playwrightests_autoscale) | Page objects, fixtures, reports|
 | [api-testing-suite](https://github.com/lekshmykm/gist_api_ui) | REST API automation  |
--  Other projects worked on are available on  [github.com/yourusername](https://github.com/lekshmykm)
 
 ## How I work
 
