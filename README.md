@@ -45,6 +45,9 @@ I use AI tools (Claude Code, Gemini, Copilot) across the testing lifecycle, and 
 - Found where they can hurt: [e.g. confident but wrong assertions, invented selectors, missed edge cases]
 - Set rules for my own use: [review every generated test, run it, keep a human decision on release]
 
+## Languages
+
+English (fluent) · German (B1, currently preparing) 
 
 ## Let's connect
 
