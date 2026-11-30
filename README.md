@@ -1,6 +1,6 @@
 # Hi, I'm Lekshmy 👋
 
-**Senior QA Engineer | Test Automation | Munich, Germany**
+**Senior QA Engineer | Test Automation (Playwright, TypeScript) | REST) | API & Mobile Testing | CI/CD | AI-Assisted Testing| Munich, Germany**
 
 I have 12+ years of experience in software quality: I build scalable automation
 frameworks, test APIs and mobile apps, and put automated tests into CI/CD pipelines
@@ -22,8 +22,8 @@ so teams get fast, reliable feedback on every release.
 
 | Project | What it shows |
 |---|---|
-| [playwright-typescript-framework]([https://github.com/lekshmykm/playwrightests_autoscale]) | Page objects, fixtures, reports|
-| [api-testing-suite]((https://github.com/lekshmykm/gist_api_ui)) | REST API automation  |
+| [playwright-typescript-framework](https://github.com/lekshmykm/playwrightests_autoscale) | Page objects, fixtures, reports|
+| [api-testing-suite](https://github.com/lekshmykm/gist_api_ui) | REST API automation  |
 - ** Other projects worked on are available on https://github.com/lekshmykm
 
 ## How I work
@@ -51,5 +51,6 @@ English (fluent) · German (B1, currently preparing)
 
 ## Let's connect
 
-- LinkedIn: https://www.linkedin.com/in/lekshmy-kannan-maya-081742186/
-- Email: lekshmy.kannan.maya@gmail.com
+- LinkedIn: [My LinkedIn profile](https://www.linkedin.com/in/lekshmy-kannan-maya-081742186/)
+- GitHub: [github.com/yourusername](https://github.com/yourusername)
+- Email: [lekshmy.kannan.maya@gmail.com](mailto:lekshmy.kannan.maya@gmail.com)
