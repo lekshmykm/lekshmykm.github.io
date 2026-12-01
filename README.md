@@ -1,6 +1,6 @@
 # Hi, I'm Lekshmy 👋
 
-**Senior QA Engineer | Test Automation (Playwright, TypeScript) | REST) | API & Mobile Testing | CI/CD | AI-Assisted Testing| Munich, Germany**
+Senior QA Engineer | Test Automation (Playwright, TypeScript) | REST) | API & Mobile Testing | CI/CD | AI-Assisted Testing| Munich, Germany
 
 I have 12+ years of experience in software quality: I build scalable automation
 frameworks, test APIs and mobile apps, and put automated tests into CI/CD pipelines
@@ -32,7 +32,7 @@ so teams get fast, reliable feedback on every release.
 
 ## AI-assisted testing
 
-I use AI tools (Claude Code, Gemini, Copilot) across the testing lifecycle, and I check their output rather than trusting it blindly.
+- I use AI tools (Claude Code, Gemini, Copilot) across the testing lifecycle, and I check their output rather than trusting it blindly.
 
 **What I have done**
 - Created reusable AI skills/instructions for [test case generation / test review / bug triage / release checks]
@@ -43,7 +43,7 @@ I use AI tools (Claude Code, Gemini, Copilot) across the testing lifecycle, and 
 
 ## Languages
 
-English (fluent) · German (B1, currently preparing) 
+- English (fluent) · German (B1, currently preparing) 
 
 ## Let's connect
 
