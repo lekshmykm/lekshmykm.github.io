@@ -20,7 +20,8 @@ so teams get fast, reliable feedback on every release.
 
 ## Featured projects
 
-| [playwright-typescript-framework](https://github.com/lekshmykm/playwright_webautomation_ts) | Page objects, fixtures, reports|
+| [playwright-typescript-UI-framework](https://github.com/lekshmykm/playwright_webautomation_ts) | Page objects, fixtures, reports|
+| [playwright-typescript-API-framework](https://github.com/lekshmykm/gist_api) | UI Page objects, fixtures, reports|
 
 ## How I work
 
